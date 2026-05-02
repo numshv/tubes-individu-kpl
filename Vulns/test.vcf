@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:<img src=x onerror=alert('xss-fn')>
+EMAIL:test@test.com
+ORG:<script>alert('xss-org')</script>
+NOTE:<img src=x onerror=alert('xss-note')>
+NICKNAME:<svg onload=alert('xss-nick')>
+END:VCARD
